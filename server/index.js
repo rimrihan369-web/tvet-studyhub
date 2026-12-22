@@ -6,6 +6,8 @@ require('dotenv').config({ path: path.join(__dirname, '.env') });
 const app = express();
 app.use(cors());
 app.use(express.json());
+app.use('/api/auth', require('./routes/auth'));
+app.use('/api/resources', require('./routes/resources'));
 
 app.get('/', (req, res) => {
   res.json({ message: 'TVET StudyHub API is running!' });
