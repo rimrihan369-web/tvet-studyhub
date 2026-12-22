@@ -1,8 +1,7 @@
-import { createRouter, createWebHistory } from 'vue-router';
-import HomeView from '../views/HomeView.vue';
-import LoginView from '../views/LoginView.vue';
-import UploadView from '../views/UploadView.vue';
-import AdminView from '../views/AdminView.vue';
+import HomeView from '../views/homeview.vue';
+import LoginView from '../views/loginview.vue';
+import UploadView from '../views/uploadview.vue';
+import AdminView from '../views/adminview.vue';
 
 const router = createRouter({
   history: createWebHistory(),
