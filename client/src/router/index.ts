@@ -1,3 +1,4 @@
+import { createRouter, createWebHistory } from 'vue-router';
 import HomeView from '../views/homeview.vue';
 import LoginView from '../views/loginview.vue';
 import UploadView from '../views/uploadview.vue';
